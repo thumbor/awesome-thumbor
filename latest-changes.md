@@ -8,7 +8,7 @@ _Projects that have a higher project-quality score compared to the last update. 
 
 _Projects that have a lower project-quality score compared to the last update. There might be a variety of reasons such as decreased downloads or code activity._
 
-- <b><a href="{}">thumbor-plugins-optipng</a></b> (<span title="Combined project-quality score" alt="Combined project-quality score">🥈2</span> · <span title="Project is trending down" alt="Project is trending down">📉</span>) -  <code>❗Unlicensed</code>
-- <b><a href="{}">remotecv-redis</a></b> (<span title="Project is trending down" alt="Project is trending down">📉</span>) -  <code>❗Unlicensed</code>
+- <b><a href="{}">thumbor-memcached</a></b> (<span title="Combined project-quality score" alt="Combined project-quality score">🥇3</span> · <span title="Project is trending down" alt="Project is trending down">📉</span>) -  <code>❗Unlicensed</code>
 - <b><a href="{}">thumbor-plugins-jp2</a></b> (<span title="Project is trending down" alt="Project is trending down">📉</span>) -  <code>❗Unlicensed</code>
+- <b><a href="{}">thumbor-multidir</a></b> (<span title="Combined project-quality score" alt="Combined project-quality score">🥉-1</span> · <span title="Project is trending down" alt="Project is trending down">📉</span>) -  <code>❗Unlicensed</code>
 
